@@ -1,2 +1,2 @@
 # site-statique
-Projet site statique
+Projet site statique pour { EPITECH }
