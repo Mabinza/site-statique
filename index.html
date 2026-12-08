@@ -1,21 +1,52 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Klivio -Plateforme de formation</title>
+    <meta name="description" content="Klivio, une plateforme de formation en ligne pour progresser à son rythme">
+    <title>Klivio - Plateforme de formation</title>
     <link rel="stylesheet" href="style.css">
-    <script src="script.js" defer></script>
 </head>
+
 <body>
-    <nav id="navbar">
-        <img src="images/logo.png" alt="Logo de Klivio" id="logo">
-        <a href="#formation">Les formations</a>
-        <form id="search">
-            <input type="search" placeholder="Rechercher">
-        </form>
-        <a href="#connexion" id="connexion">Connexion</a>
-        <a href="#inscription" id="">Inscription</a>
-    </nav>
+    <header class="menu" id="accueil">
+        <nav class="nav">
+            <a href="#accueil">
+                <img src="images/logo.png" id="logo" alt="Logo de Klivio">
+            </a>
+
+            <a href="#formation" class="lien">Les formations</a>
+
+            <form role="search" class="search">
+                <label for="recherche" hidden>Rechercher une formation</label>
+                <input type="search" name="q" id="recherche" placeholder="Rechercher">
+
+                <button id="search" type="submit">
+                    <img src="images/icone.svg" alt="Rechercher" class="search-button">
+                </button>
+            </form>
+
+            <div class="button">
+                <button type="button" id="signin">Connexion</button>
+                <button type="button" id="signup">Inscription</button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="bg-header">
+                <h1 class="text">Klivio, l’allié de votre progression</h1>
+                <p>Les meilleures formations sur le développement personnel</p>
+                <button type="button" class="more">En savoir plus</button>
+            </div>
+        </section>
+    </main>
+
+    <footer class="foot">
+
+    </footer>
 </body>
+
 </html>
