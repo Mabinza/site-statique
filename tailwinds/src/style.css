@@ -1,0 +1,41 @@
+@import "tailwindcss" source(none);
+@source "../index.html";
+
+@font-face {
+    font-family: Montserrat;
+    src: url("./montserrat.woff2") format("woff2");
+    font-weight: 100 900;
+    font-display: swap;
+}
+
+@theme {
+    --font-sans: Montserrat, sans-serif;
+}
+
+.fond {
+    background: radial-gradient(ellipse at 2% 5%, #08795f, transparent 47%),
+                radial-gradient(ellipse at 100% 48%, #104b66, transparent 48%),
+                linear-gradient(135deg, #102d35, #08192b 65%, #101e34);
+}
+
+.fond::before {
+    content: "";
+    position: absolute;
+    inset: -56px;
+    background-image: linear-gradient(#ffffff0a 1px, transparent 1px),
+                      linear-gradient(90deg, #ffffff0a 1px, transparent 1px);
+    background-size: 56px 56px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .fond::before { animation: grille 24s linear infinite; }
+}
+
+@keyframes grille {
+    to { transform: translate(56px, 56px); }
+}
+
+@keyframes carre {
+    0%, 100% { opacity: .15; transform: scale(.65); }
+    50% { opacity: .45; transform: scale(5.5) rotate(90deg); }
+}
